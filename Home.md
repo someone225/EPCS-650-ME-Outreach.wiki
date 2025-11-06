@@ -2,6 +2,8 @@
 
 **multiMotor is an Arduino zip library built to facilitate the management of dc motors interfacing with a l293n motor driver**
 
+**multiMotor currently only supports 12V motors, but compatibility range may increase in future updates**
+
 ***
 
 ### Declaring a new multiMotor class:

@@ -1,6 +1,6 @@
-# multiMotor library wiki:
+**multiMotor library wiki:**
 
-## multiMotor is an Arduino zip library built to facilitate the management of dc motors interfacing with a l293n motor driver
+**multiMotor is an Arduino zip library built to facilitate the management of dc motors interfacing with a l293n motor driver**
 
 ***
 

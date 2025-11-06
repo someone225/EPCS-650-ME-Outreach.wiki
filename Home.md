@@ -20,7 +20,7 @@ The supported setup for single channel motors is shown below:
 
 a single motor controller cannot have more than 2 single channel motors
 
-### `initSingle(int ctr1, int ctr2, int id, int pwm):`
+### `**initSingle** (_int_ ctr1, _int_ ctr2, _int_ id, _int_ pwm):`
 
 _initializes pin configuration for a single-channel motor_
 
@@ -34,7 +34,7 @@ returns an integer, `1` or `2`,  representing the channel number of the initiali
 
 return `0` otherwise
 
-### `driveSingle(char dir, int id, float power)`
+### `**driveSingle** (_char_ dir, _int_ id, _float_ power)`
 
 _applies power to a single channel motor_
 
@@ -63,7 +63,7 @@ It is **highly recommended** to remove the 5v power supply jumper on the l293n a
 
 a single motor driver cannot have more than 1 dual channel motor
 
-### `initDual(int ctr1, int ctr2, int ctr3, int ctr4, int pwmA, int pwmB, float ocMaxWattage)`
+### `**initDual** (_int_ ctr1, _int_ ctr2, _int_ ctr3, _int_ ctr4, _int_ pwmA, _int_ pwmB, _float_ ocMaxWattage)`
 
 _initializes a dual-channel motor_
 
@@ -75,7 +75,7 @@ _initializes a dual-channel motor_
 
 returns `1` if a dual channel motor has been initialized successfully
 
-### `driveDual(char dir, float power)`
+### `**driveDual** (_char_ dir, _float_ power)`
 
 _applies power to a dual channel motor_
 
@@ -85,7 +85,7 @@ _applies power to a dual channel motor_
 
 returns `1` if the motor has been powered successfully
 
-### `overclock(float ocWattage)`
+### `**overclock** (_float_ ocWattage)`
 
 _overclocks a dual channel motor. Will not overclock if target value is above initialized overclock max wattage_
 

@@ -12,7 +12,7 @@ Example: `motor multiMotor` declares a new `multiMotor` class with the name `mot
 
 
 ***
-### Functions for single channel motors:
+## Functions for single channel motors:
 
 The supported setup for single channel motors is shown below:
 
@@ -53,7 +53,7 @@ returns an integer, `1` or `2`,  representing the channel number of the motor if
 returns `0` otherwise
 
 ***
-### Functions for dual channel motors:
+## Functions for dual channel motors:
 
 A dual channel motor involves connecting both output channels of the l293n driver to a single motor.
 

@@ -65,6 +65,8 @@ The supported configuration for dual channel motors is as follows:
 
 It is **highly recommended** to remove the 5v power supply jumper on the l293n and instead provide a 5v isolated power source through the 5v pin to avoid overloading the motor driver
 
+It is **REQUIRED** that the VCC and GND lines for both channels are inline with each other. A short circuit will occur otherwise
+
 a single motor driver cannot have more than 1 dual channel motor
 
 ### initDual

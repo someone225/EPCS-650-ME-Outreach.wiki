@@ -20,7 +20,7 @@ The supported setup for single channel motors is shown below:
 
 a single motor controller cannot have more than 2 single channel motors
 
-### `**initSingle** (_int_ ctr1, _int_ ctr2, _int_ id, _int_ pwm):`
+### ` **initSingle** (_int_ ctr1, _int_ ctr2, _int_ id, _int_ pwm):`
 
 _initializes pin configuration for a single-channel motor_
 
